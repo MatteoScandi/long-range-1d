@@ -13,8 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Check source provenance and build coverage
         run: python3 scripts/check_layout.py
+
       - uses: leanprover/lean-action@v1
         with:
           auto-config: false
@@ -24,5 +26,6 @@ jobs:
           use-mathlib-cache: true
           axiom-audit: true
           axiom-audit-root: MainResults
-      - name: Check the seven public theorem dependencies
+
+      - name: Check the 17 public certificates
         run: lake env lean Paper/AxiomAudit.lean
