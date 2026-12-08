@@ -23,6 +23,6 @@ jobs:
           lint: false
           use-mathlib-cache: true
           axiom-audit: true
-          axiom-audit-root: Publication
+          axiom-audit-root: MainResults
       - name: Check the seven public theorem dependencies
         run: lake env lean Paper/AxiomAudit.lean
