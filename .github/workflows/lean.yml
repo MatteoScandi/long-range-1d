@@ -1,0 +1,28 @@
+name: Verify Lean certificates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check source provenance and build coverage
+        run: python3 scripts/check_layout.py
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          axiom-audit: true
+          axiom-audit-root: Publication
+      - name: Check the seven public theorem dependencies
+        run: lake env lean Paper/AxiomAudit.lean

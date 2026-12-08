@@ -1,0 +1,19 @@
+import MainResults
+import Lean
+
+open Lean in
+run_cmd do
+  let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
+  let env ← getEnv
+  let mut count : Nat := 0
+  for (name, _) in env.constants.toList do
+    if (`Publication).isPrefixOf name then
+      count := count + 1
+      let axioms ← collectAxioms name
+      let unexpected := axioms.filter (fun a => !allowed.contains a)
+      if !unexpected.isEmpty then
+        throwError "Unexpected axioms in {name}: {unexpected}"
+  if count == 0 then
+    throwError "No Publication declarations were found"
+  logInfo m!"Audited {count} Publication declarations and their transitive axiom dependencies; only propext, Classical.choice, and Quot.sound are allowed."
+

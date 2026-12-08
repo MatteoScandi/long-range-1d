@@ -1,0 +1,733 @@
+{
+    "source_collection":  "Claude outputs",
+    "files":  {
+                  "Thm1/Check.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Check.lean",
+                                          "sha256":  "be33d3bb90ce8fd963d0be7c1232c364786c044a89018c08f80e48d8ddf4d855",
+                                          "also_in":  [
+                                                          "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Check.lean"
+                                                      ]
+                                      },
+                  "Thm1/Comb.lean":  {
+                                         "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Comb.lean",
+                                         "sha256":  "352a274776bf85cbdd90d43a88ad8ac572240c9d5af6d2dff2ddbbebd4ce8b1e",
+                                         "also_in":  [
+                                                         "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Comb.lean"
+                                                     ]
+                                     },
+                  "Thm1/Dominate.lean":  {
+                                             "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Dominate.lean",
+                                             "sha256":  "b9fa3eac1a7ec44cc10ae05649bed60ad37f0ef68bf3626574ef66b846781620",
+                                             "also_in":  [
+                                                             "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Dominate.lean"
+                                                         ]
+                                         },
+                  "Thm1/Egf.lean":  {
+                                        "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Egf.lean",
+                                        "sha256":  "5d71156e87a217f43c59a32031367abdefb9c5ced1488eb68e8d7b89336c6b94",
+                                        "also_in":  [
+                                                        "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Egf.lean"
+                                                    ]
+                                    },
+                  "Thm1/Entire.lean":  {
+                                           "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Entire.lean",
+                                           "sha256":  "be84e9e806a92fe33c192e00f95087f26d9b6ad24a0b5eed089e4afa9bd03492",
+                                           "also_in":  [
+                                                           "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Entire.lean"
+                                                       ]
+                                       },
+                  "Thm1/LongRange.lean":  {
+                                              "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/LongRange.lean",
+                                              "sha256":  "1579971a45af4e9f5c7084bace53ee55f280ad5536b67a69ca48a7dc7048707d",
+                                              "also_in":  [
+                                                              "Lean certificates (final notes)/KBody_lean_certificate/Thm1/LongRange.lean"
+                                                          ]
+                                          },
+                  "Thm1/Main.lean":  {
+                                         "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Main.lean",
+                                         "sha256":  "d505c91a58cf5b17d0c1a29356037036f12678e427f07cda5288cde56110999e",
+                                         "also_in":  [
+                                                         "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Main.lean"
+                                                     ]
+                                     },
+                  "Thm1/Operator.lean":  {
+                                             "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Operator.lean",
+                                             "sha256":  "64afc465dbf2195a7d5d1acc1671e198c06c331dbf74744feb32aa12ebd1946b",
+                                             "also_in":  [
+                                                             "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Operator.lean"
+                                                         ]
+                                         },
+                  "Thm1/Paper.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1/Paper.lean",
+                                          "sha256":  "e49a89b61501c806aa876c69949cd14b86e0ec3450c0f621771a0dc053a18c44",
+                                          "also_in":  [
+                                                          "Lean certificates (final notes)/KBody_lean_certificate/Thm1/Paper.lean"
+                                                      ]
+                                      },
+                  "Thm1.lean":  {
+                                    "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm1.lean",
+                                    "sha256":  "a651f834d254dd240da071f4e00e5b27f17813cc5180077e15d02a24a75984a4",
+                                    "also_in":  [
+                                                    "Lean certificates (final notes)/KBody_lean_certificate/Thm1.lean"
+                                                ]
+                                },
+                  "Thm2/Check.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2/Check.lean",
+                                          "sha256":  "802abbfe441c81fb75c465cb8350e8512d70382bae307fd42cf5462a88f0519b",
+                                          "also_in":  [
+                                                          "Lean certificates (final notes)/KBody_lean_certificate/Thm2/Check.lean"
+                                                      ]
+                                      },
+                  "Thm2/Lower.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2/Lower.lean",
+                                          "sha256":  "3f853b1c9ca1d6d2f37aac5397f5b89b2a3d12449fef4a87896a2ec638e60f79",
+                                          "also_in":  [
+                                                          "Lean certificates (final notes)/KBody_lean_certificate/Thm2/Lower.lean"
+                                                      ]
+                                      },
+                  "Thm2/Main.lean":  {
+                                         "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2/Main.lean",
+                                         "sha256":  "be9d4b6de9bdfb1ff7510d68556315b1d8746f1885661f1ce804c84d553f3801",
+                                         "also_in":  [
+                                                         "Lean certificates (final notes)/KBody_lean_certificate/Thm2/Main.lean"
+                                                     ]
+                                     },
+                  "Thm2/QuasiExp.lean":  {
+                                             "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2/QuasiExp.lean",
+                                             "sha256":  "e3503748a549c4cf1d623d4a8709deb3a8439d411653e7409e27a8ca9696274c",
+                                             "also_in":  [
+                                                             "Lean certificates (final notes)/KBody_lean_certificate/Thm2/QuasiExp.lean"
+                                                         ]
+                                         },
+                  "Thm2/Upper.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2/Upper.lean",
+                                          "sha256":  "0e0dd4d5a27412bdeea495ed078989d685eced25adc0702ccb2b0d342f335646",
+                                          "also_in":  [
+                                                          "Lean certificates (final notes)/KBody_lean_certificate/Thm2/Upper.lean"
+                                                      ]
+                                      },
+                  "Thm2.lean":  {
+                                    "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm2.lean",
+                                    "sha256":  "f825ba0892fcd36b67fa78b10c2c95704da313af815135c7a8ba3568f52dcfb3",
+                                    "also_in":  [
+                                                    "Lean certificates (final notes)/KBody_lean_certificate/Thm2.lean"
+                                                ]
+                                },
+                  "Thm3/Check.lean":  {
+                                          "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm3/Check.lean",
+                                          "sha256":  "976994fdb6847bedeb347fff53037337bb29e9dbd229d9cd0ca3af09a6356af0",
+                                          "also_in":  [
+
+                                                      ]
+                                      },
+                  "Thm3/Main.lean":  {
+                                         "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm3/Main.lean",
+                                         "sha256":  "f605b5b584307c570e00faac35fbc0141fd17eb5ac1728abda0c73b6f314cc1d",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "Thm3.lean":  {
+                                    "source":  "Lean certificates (final notes)/Thm3_lean_certificate/Thm3.lean",
+                                    "sha256":  "6b504cd0d00bbf0483e44ec43d90adcca7dd26a968eeadece3022ef4313b0682",
+                                    "also_in":  [
+
+                                                ]
+                                },
+                  "KBody/Check.lean":  {
+                                           "source":  "Lean certificates (final notes)/KBody_lean_certificate/KBody/Check.lean",
+                                           "sha256":  "d42f1ad7f6ffd3713d4fe72ec0af926f47aae4cc17b6117418eec6cfb5a5c407",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "KBody/Limit.lean":  {
+                                           "source":  "Lean certificates (final notes)/KBody_lean_certificate/KBody/Limit.lean",
+                                           "sha256":  "79aec73d0f4e9551fd1aa1ac7fab937e2484b59d0b3b822cadad86ecd3476f37",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "KBody/Main.lean":  {
+                                          "source":  "Lean certificates (final notes)/KBody_lean_certificate/KBody/Main.lean",
+                                          "sha256":  "43f21ce8d478947353e687549d5782066ce5789a13bc3484f0bee7968368e4c0",
+                                          "also_in":  [
+
+                                                      ]
+                                      },
+                  "KBody.lean":  {
+                                     "source":  "Lean certificates (final notes)/KBody_lean_certificate/KBody.lean",
+                                     "sha256":  "790509a76ca5d0cbe9614096bdae78c3187db354efa9aa3e288f52372f2241be",
+                                     "also_in":  [
+
+                                                 ]
+                                 },
+                  "QTO/Admissible.lean":  {
+                                              "source":  "QTO_certificate_v5/QTO/Admissible.lean",
+                                              "sha256":  "26fba35cd8694e95c83db8e5495b61e32387682930cae4305d2934760b01de54",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "QTO/Chain.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Chain.lean",
+                                         "sha256":  "a3d70eb9cae0b86163dc4f5245082d0d2f732e3ef78342e9c0febed5183615cc",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Check.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Check.lean",
+                                         "sha256":  "39e567cf85809bbf0fa926ed3d34d3df539515fe1255b0fb9cd199158c2eeb2b",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Cone.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/Cone.lean",
+                                        "sha256":  "a5180583700b10797a31e23abbbb2e7803b9ce1629f34ad0c1de2472378a7569",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "QTO/Contraction.lean":  {
+                                               "source":  "QTO_certificate_v5/QTO/Contraction.lean",
+                                               "sha256":  "33041e4887beef01a9c6f9589546955645f68658dcd9747596bb5bf66375c9fd",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "QTO/DecayCorr.lean":  {
+                                             "source":  "QTO_certificate_v5/QTO/DecayCorr.lean",
+                                             "sha256":  "c06cb8fbdb0a5258acdaa66e1ba8a61885be96625480da19e42b3cb7a4b505b1",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "QTO/DecayRates.lean":  {
+                                              "source":  "QTO_certificate_v5/QTO/DecayRates.lean",
+                                              "sha256":  "3c53767afa3e23b3a147ed09ae4c9c6f9ced37e952528c6038240c612cf0d221",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "QTO/DecayRates2.lean":  {
+                                               "source":  "QTO_certificate_v5/QTO/DecayRates2.lean",
+                                               "sha256":  "8f7b54a87d94ffef6555d970b8a34f8c963760df626f04ab69b91bb604bbe2f7",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "QTO/DecayRates3.lean":  {
+                                               "source":  "QTO_certificate_v5/QTO/DecayRates3.lean",
+                                               "sha256":  "d73a763da127abb56f58a7117d36f09e1e71bc1643747372e61d3d556357ccab",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "QTO/Fbeta.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Fbeta.lean",
+                                         "sha256":  "d73eb9e46770f33ede1b96fa4de7dee32ca57552846ddd52ed92ed4dd7c0b138",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/FiniteCorr.lean":  {
+                                              "source":  "QTO_certificate_v5/QTO/FiniteCorr.lean",
+                                              "sha256":  "2122e9f01eaf45aa4cfb78757efa4be51c3c37a5199674a47f312f5cc3a41099",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "QTO/FiniteVolume.lean":  {
+                                                "source":  "QTO_certificate_v5/QTO/FiniteVolume.lean",
+                                                "sha256":  "2dd612bc1a430997519ccbc6f7a220c05733d731750fbe3e6fc7f8e17f7ac307",
+                                                "also_in":  [
+
+                                                            ]
+                                            },
+                  "QTO/FixedPoint.lean":  {
+                                              "source":  "QTO_certificate_v5/QTO/FixedPoint.lean",
+                                              "sha256":  "f73b8ec4dd60e5d86e98a9593a64a6bf559525b589c0c4aeb55e3dcb39bab11b",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "QTO/Infinite.lean":  {
+                                            "source":  "QTO_certificate_v5/QTO/Infinite.lean",
+                                            "sha256":  "2dcb42a667bbdd85577f099bfe2fc7a88c92da4b0a09631fd36d30c7d6f850b1",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "QTO/Invariance.lean":  {
+                                              "source":  "QTO_certificate_v5/QTO/Invariance.lean",
+                                              "sha256":  "07aa4179c5472d654b40baec075d335d76c14a2de471befb0dbb5d7f3550c1bc",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "QTO/Limit.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Limit.lean",
+                                         "sha256":  "e77c2c235e74230fd08e5ee44c49989e5c4701bfaf1bef5123453f76d2ea1022",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Loc3.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/Loc3.lean",
+                                        "sha256":  "190cf77703a2fe2736f80f2e1fdc06eb20c1056794d709cf49895242b8bf2d5f",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "QTO/Local.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Local.lean",
+                                         "sha256":  "922201a4b683f4340e10b6ed44fe90357b7d44d6e0272e8ba1203f22da744102",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Main.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/Main.lean",
+                                        "sha256":  "451091266cd9baad1671b3a5b7840b737c5b6852326c34f73df7a33d43783dc4",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "QTO/Model.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Model.lean",
+                                         "sha256":  "2d7fdc710f6655e2955dd108cfa601aeb5ea8a5d7d1079b1435b6b6e96aae326",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Order.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Order.lean",
+                                         "sha256":  "572e64e4947445a3616e23d15b366a1e4a552cd4902bf06eb9858f0b0f2f40ad",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/PMap.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/PMap.lean",
+                                        "sha256":  "47522bebdb11d70dcf20dea91c4c03d7c012ee03be8b384fa523d59a94d53066",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "QTO/QBPLayer.lean":  {
+                                            "source":  "QTO_certificate_v5/QTO/QBPLayer.lean",
+                                            "sha256":  "88c190124378dd7f2e591088ccf9519d36330ff67766b126490927e29ff39009",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "QTO/Recursion.lean":  {
+                                             "source":  "QTO_certificate_v5/QTO/Recursion.lean",
+                                             "sha256":  "0e4209f6502cf0638216a0b107a72ecca078efcc338b226893aa13939cc393b2",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "QTO/Sqrt.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/Sqrt.lean",
+                                        "sha256":  "7dae2694d645963a12500c01279e01dc3033dcbcfd1983e8ed4f35b6e644df85",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "QTO/State.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/State.lean",
+                                         "sha256":  "301a50a26c8a3c315e5c6bc9172dc63186559ac195d4fb6fe913eafd35e0d798",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/TOE.lean":  {
+                                       "source":  "QTO_certificate_v5/QTO/TOE.lean",
+                                       "sha256":  "59f4175075a9a9266def317e3eb2e7bf52109cfc9a361049dd7668b307c70f54",
+                                       "also_in":  [
+
+                                                   ]
+                                   },
+                  "QTO/Tails.lean":  {
+                                         "source":  "QTO_certificate_v5/QTO/Tails.lean",
+                                         "sha256":  "e034df1d5700c737d2d47a47bf5a0cd75a78a190516c4bd96a716c4b5fa3afc4",
+                                         "also_in":  [
+
+                                                     ]
+                                     },
+                  "QTO/Telescope.lean":  {
+                                             "source":  "QTO_certificate_v5/QTO/Telescope.lean",
+                                             "sha256":  "ed49e40b43a3f8e5619b1345bfc70af60b94a772b699f483e5ff51f81cad16a4",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "QTO/ThermoLimit.lean":  {
+                                               "source":  "QTO_certificate_v5/QTO/ThermoLimit.lean",
+                                               "sha256":  "bd409582e532815789e12e98da73936f19353b8ba758ea71ff0fee6a3babed2a",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "QTO/Tilt.lean":  {
+                                        "source":  "QTO_certificate_v5/QTO/Tilt.lean",
+                                        "sha256":  "ef13d4bac2e95e9d78395b4f1e9dd1ad766886f2bb394d16542c8908ae7452e7",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "Analytic/Check.lean":  {
+                                              "source":  "Analytic_lean_certificate/Analytic/Check.lean",
+                                              "sha256":  "2d530e79592b997f921d8d1a10c331ad8f813f4789ca68cff65295e4150bd300",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "Analytic/Fekete.lean":  {
+                                               "source":  "Analytic_lean_certificate/Analytic/Fekete.lean",
+                                               "sha256":  "d5a9deca71e3591cf0b766eebe0d9ebf5569f07dceb52af739cb6c196f56d926",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "Analytic/Holder.lean":  {
+                                               "source":  "Analytic_lean_certificate/Analytic/Holder.lean",
+                                               "sha256":  "d27360a0075455eec11253c051d7eb8ddb721d4aea8433456356ae1af794ef52",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "Analytic/KP.lean":  {
+                                           "source":  "Analytic_lean_certificate/Analytic/KP.lean",
+                                           "sha256":  "8802811398e882d10829fc946f41514e77c288f299e64bf39c38ef5199cb3281",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "Analytic/Main.lean":  {
+                                             "source":  "Analytic_lean_certificate/Analytic/Main.lean",
+                                             "sha256":  "6e9af1bf14b94ecd9f0716e7b1007f387da001e3e5597fc6def262fa4813a70f",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "Analytic/OneSpacer.lean":  {
+                                                  "source":  "Analytic_lean_certificate/Analytic/OneSpacer.lean",
+                                                  "sha256":  "4b32ead1bb886ce701e21f20ea2cfeca5a2629d56219417c179c1fa6d5327e41",
+                                                  "also_in":  [
+
+                                                              ]
+                                              },
+                  "Analytic/Params.lean":  {
+                                               "source":  "Analytic_lean_certificate/Analytic/Params.lean",
+                                               "sha256":  "5698692dce954cf618f72e28757c0d3ec64252630f61049e446791f63287d8e8",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "Analytic/Polymer.lean":  {
+                                                "source":  "Analytic_lean_certificate/Analytic/Polymer.lean",
+                                                "sha256":  "59797f06d4e068a1f54a35576d858b733c5122e4de107a70e414fce42ec4b167",
+                                                "also_in":  [
+
+                                                            ]
+                                            },
+                  "Analytic/StarComp.lean":  {
+                                                 "source":  "Analytic_lean_certificate/Analytic/StarComp.lean",
+                                                 "sha256":  "ad52a0ae7291b95b6e4d7c1ff0d748fef07578514a12a2ea40b355e52c2c0944",
+                                                 "also_in":  [
+
+                                                             ]
+                                             },
+                  "Analytic/TreeSum.lean":  {
+                                                "source":  "Analytic_lean_certificate/Analytic/TreeSum.lean",
+                                                "sha256":  "2c91fdb65d257dd2f54437c4279d3852ddbb71c52364617854833982043ed67a",
+                                                "also_in":  [
+
+                                                            ]
+                                            },
+                  "Analytic.lean":  {
+                                        "source":  "Analytic_lean_certificate/Analytic.lean",
+                                        "sha256":  "0ef035f78b83f812d6ba1fe2df6149f512103c3d8f2d5487dcf4994a9b12ab33",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "LRNotes/Check.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Check.lean",
+                                             "sha256":  "a44988328cbcc0805576ad6755ba53a6f14b789f96a1119a89bb98ca964c63b6",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "LRNotes/Common.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Common.lean",
+                                              "sha256":  "ba42e6625e43bf5e21b78cb94cab8b7b3a3f2377c0cf5a6947819815d0e3da5b",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "LRNotes/Conv.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Conv.lean",
+                                            "sha256":  "416b481145b5e9a86d8596540f90a7d716b0725f226dea732b599954354839ad",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "LRNotes/Depol.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Depol.lean",
+                                             "sha256":  "f998a13a57d2aad0b8708faaeff12a867f1a8469febc3c484384538151eb52c3",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "LRNotes/Filter.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Filter.lean",
+                                              "sha256":  "720cf4ee99fd4e4f60f9a59b68d7f3f39cd0f68a850525e5ccc3add39c823460",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "LRNotes/GFun.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/GFun.lean",
+                                            "sha256":  "a2a2b7f64114d97b363127285cc0bf498f333291fc8f225a0b5ced616933c3b8",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "LRNotes/Haar.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/Haar.lean",
+                                            "sha256":  "cc46491929cecc3172c3e205e33474151f44d7c67455dba25211111af000c4fd",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "LRNotes/RowExp.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/RowExp.lean",
+                                              "sha256":  "fa2c10d11f4cc54f6acbd270781fd81923868283211795e3de9ca76a1d2b681a",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "LRNotes/RowPow.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes/RowPow.lean",
+                                              "sha256":  "214a9c44dd630205be4f48544adf923cff382913e384a4a910b26f10b42fc0ba",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "LRNotes.lean":  {
+                                       "source":  "LiebRobinson_QBP_notes_lean_certificate/LRNotes.lean",
+                                       "sha256":  "4bd4cc0c2276089b6bbbb172e0b32088f0d777ac6f46458351364ef4c6f750b5",
+                                       "also_in":  [
+
+                                                   ]
+                                   },
+                  "LiebRobinson/Bound.lean":  {
+                                                  "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/Bound.lean",
+                                                  "sha256":  "7e64f1b0effd49133feb2dd7f7d5b6037d4e110f179856a79c0f7f7686bc2f0d",
+                                                  "also_in":  [
+
+                                                              ]
+                                              },
+                  "LiebRobinson/Check.lean":  {
+                                                  "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/Check.lean",
+                                                  "sha256":  "3a22db35fb56a3790e0f1c5625b82ab438f439d4fd9b357308ab78ff2dcc8824",
+                                                  "also_in":  [
+
+                                                              ]
+                                              },
+                  "LiebRobinson/Dynamics.lean":  {
+                                                     "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/Dynamics.lean",
+                                                     "sha256":  "278fa880e0c5396e8fd1c6876810106cccd5c85d9d3853d329ff0f85f3876af0",
+                                                     "also_in":  [
+
+                                                                 ]
+                                                 },
+                  "LiebRobinson/Imports.lean":  {
+                                                    "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/Imports.lean",
+                                                    "sha256":  "59d86f7651f5ac6b82736b80e1a890f5a24d9024f1acded425f1806c4ed124c1",
+                                                    "also_in":  [
+
+                                                                ]
+                                                },
+                  "LiebRobinson/Main.lean":  {
+                                                 "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/Main.lean",
+                                                 "sha256":  "e997ee1c97f18c3bb8d1ebd85313138a3a27c6290866dd63a38c7d77b30bd760",
+                                                 "also_in":  [
+
+                                                             ]
+                                             },
+                  "LiebRobinson/OneD.lean":  {
+                                                 "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson/OneD.lean",
+                                                 "sha256":  "ee898d71ca13b5a260ab5c0b619d92cf687a0da21d088a58e27207e735cb8fb8",
+                                                 "also_in":  [
+
+                                                             ]
+                                             },
+                  "LiebRobinson.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/LiebRobinson.lean",
+                                            "sha256":  "2e8cdb1eb297e71ff4e2cc19fc76cc3ee071ecd6f347e6c98e94d3df479b2798",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "PowerLaw/Analysis.lean":  {
+                                                 "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Analysis.lean",
+                                                 "sha256":  "9592f0f641b217c7af5df971bceb1b41aa18201028f8483e4f184fb8e7483c1e",
+                                                 "also_in":  [
+
+                                                             ]
+                                             },
+                  "PowerLaw/Check.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Check.lean",
+                                              "sha256":  "33e7354372b7dd0366ef767f65bfc3214716c2006e19d97355e4d9a27dd0994a",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "PowerLaw/Duhamel.lean":  {
+                                                "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Duhamel.lean",
+                                                "sha256":  "8fc4eba53da8c03a2f6b4fdfb1975dfbcd2aaf46d9f87caa36547902c1e2fa19",
+                                                "also_in":  [
+
+                                                            ]
+                                            },
+                  "PowerLaw/Final.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Final.lean",
+                                              "sha256":  "5c9395dabb7af837b7903bf10c5e17ca929ca6892cb719389eeb5b6b50f121af",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "PowerLaw/Induction.lean":  {
+                                                  "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Induction.lean",
+                                                  "sha256":  "0559bdf73c9c6537748c08ea1a349690c394f4249fb0522a7cdbad800bbc3272",
+                                                  "also_in":  [
+
+                                                              ]
+                                              },
+                  "PowerLaw/Main.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw/Main.lean",
+                                             "sha256":  "6523448d62626eb6051ef9556762b269d389cfa5e6c1bfece2c48be1231666b8",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "PowerLaw.lean":  {
+                                        "source":  "LiebRobinson_QBP_notes_lean_certificate/PowerLaw.lean",
+                                        "sha256":  "27186b7006f4c7b21611a0ce594150c98b8ab883b7a500ffe92a58df59426929",
+                                        "also_in":  [
+
+                                                    ]
+                                    },
+                  "TwoBody/B40.lean":  {
+                                           "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/B40.lean",
+                                           "sha256":  "29b6dd20fd0bab02795421435442f0aa55971b5ce1de5d7e3c9f4e3aa0c0a9ff",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "TwoBody/Chain.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Chain.lean",
+                                             "sha256":  "31396a07cfbae0a180d1a8f242f74da578c3fe7ad86f2d45abc0a69c5b587ca6",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "TwoBody/Check.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Check.lean",
+                                             "sha256":  "4371d24b2dba47327169d65a59de8879ce1800402f8f40c04d32af27aa2b719d",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "TwoBody/Counting.lean":  {
+                                                "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Counting.lean",
+                                                "sha256":  "8c7e16110c73fc5f29c29e2d9d8334578e00f5656dc4406f1bf8fdbd43a5a572",
+                                                "also_in":  [
+
+                                                            ]
+                                            },
+                  "TwoBody/Decomp.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Decomp.lean",
+                                              "sha256":  "682727564f4d409deb3d94ce73b82b5ad02e7a993e42f6a178d9339ba57307a9",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "TwoBody/Final.lean":  {
+                                             "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Final.lean",
+                                             "sha256":  "4f05a70172bee71498fdee6ca4f9532ec500abb19ed9988aeb893dfac0685e10",
+                                             "also_in":  [
+
+                                                         ]
+                                         },
+                  "TwoBody/IP.lean":  {
+                                          "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/IP.lean",
+                                          "sha256":  "de726f2d157de301f9a753c14064bfc846fac80b2d7429bb14cff56de9ba4aa0",
+                                          "also_in":  [
+
+                                                      ]
+                                      },
+                  "TwoBody/Kernel.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Kernel.lean",
+                                              "sha256":  "e0e9936f7956d1125a1b804efd5234f003026fa59cac46011fa966ee445f83a4",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "TwoBody/Pieces.lean":  {
+                                              "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Pieces.lean",
+                                              "sha256":  "32339f95c4250f00ba25ab6a5c4bdfd187c407238fd6e8fa5128a0edcbbd98a5",
+                                              "also_in":  [
+
+                                                          ]
+                                          },
+                  "TwoBody/REP.lean":  {
+                                           "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/REP.lean",
+                                           "sha256":  "36e122f98da64208a93e9e5c3a128995ef1a80fd93ca0c144a5c00f4168c95e9",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "TwoBody/REP2.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/REP2.lean",
+                                            "sha256":  "126319d29513eb206ca8399a417a6983324ba7c0051c01dd1747b5ed57319d79",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "TwoBody/REP3.lean":  {
+                                            "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/REP3.lean",
+                                            "sha256":  "1d3509a855b60d5eb163d8614650a4021d290ded048367a7044d4d43b51e3978",
+                                            "also_in":  [
+
+                                                        ]
+                                        },
+                  "TwoBody/Setting.lean":  {
+                                               "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/Setting.lean",
+                                               "sha256":  "d4d8cce08a9b0b25a17a5aec4173a6155f69c8afc217e501d538b0121fa01010",
+                                               "also_in":  [
+
+                                                           ]
+                                           },
+                  "TwoBody/TDN.lean":  {
+                                           "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody/TDN.lean",
+                                           "sha256":  "7e685d74b841897bfde97c1f03bb55d568738cc11a8677e4dba0b9389b8987a0",
+                                           "also_in":  [
+
+                                                       ]
+                                       },
+                  "TwoBody.lean":  {
+                                       "source":  "LiebRobinson_QBP_notes_lean_certificate/TwoBody.lean",
+                                       "sha256":  "08e38dfc9f981ff2c2690576eba98046754b25f5fb6031ad0d92dfbca4a0ad8b",
+                                       "also_in":  [
+
+                                                   ]
+                                   }
+              }
+}

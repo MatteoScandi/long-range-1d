@@ -1,0 +1,1158 @@
+⚠ [5807/5849] Built Analytic.StarComp (14s)
+warning: Proofs/Analytic/StarComp.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5808/5849] Ran Analytic.StarComp:irArts
+warning: Proofs/Analytic/StarComp.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5809/5849] Built Thm1.Comb (14s)
+warning: Proofs/Thm1/Comb.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Comb.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5810/5855] Ran Thm1.Comb:irArts
+warning: Proofs/Thm1/Comb.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Comb.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5811/5857] Built Analytic.TreeSum (15s)
+warning: Proofs/Analytic/TreeSum.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/TreeSum.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/TreeSum.lean:160:28: Variable name `hg''` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg''
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5812/5857] Ran Analytic.TreeSum:irArts
+warning: Proofs/Analytic/TreeSum.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/TreeSum.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5815/5869] Built Analytic.Fekete (15s)
+warning: Proofs/Analytic/Fekete.lean: imports `Mathlib.Analysis.Subadditive` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5816/5869] Ran Analytic.Fekete:irArts
+warning: Proofs/Analytic/Fekete.lean: imports `Mathlib.Analysis.Subadditive` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5821/5927] Built Analytic.KP (15s)
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/KP.lean:249:13: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [5822/5927] Ran Analytic.KP:irArts
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/KP.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5847/5977] Built Analytic.Params (15s)
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Order.Filter.AtTopBot.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5848/5977] Ran Analytic.Params:irArts
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Params.lean: imports `Mathlib.Order.Filter.AtTopBot.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6331/6521] Built Analytic.OneSpacer (16s)
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.Complex.Hadamard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/OneSpacer.lean:78:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Proofs/Analytic/OneSpacer.lean:255:25: Variable name `hJ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hJ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:255:47: Variable name `hJ₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hJ₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:313:75: Variable name `hβ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:314:5: Variable name `hC₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:314:20: Variable name `hC₂₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC₂₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:314:37: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:314:50: Variable name `hlam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:339:5: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/Analytic/OneSpacer.lean:339:30: Variable name `hΔ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΔ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6332/6521] Ran Analytic.OneSpacer:irArts
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.Complex.Hadamard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/OneSpacer.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6436/6709] Built Analytic.Holder (16s)
+warning: Proofs/Analytic/Holder.lean: imports `Mathlib.Analysis.Complex.Hadamard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Holder.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Holder.lean:83:45: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Analytic/Holder.lean:84:15: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [this, Finset.sum_ite_eq', Finset.mem_univ, if_true, Real.sqrt_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Analytic/Holder.lean:90:8: This simp argument is unused:
+  mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Analytic/Holder.lean:90:16: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mulVec, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Analytic/Holder.lean:90:28: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Proofs/Analytic/Holder.lean:219:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [6437/6709] Ran Analytic.Holder:irArts
+warning: Proofs/Analytic/Holder.lean: imports `Mathlib.Analysis.Complex.Hadamard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Analytic/Holder.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6636/6868] Built LiebRobinson.Imports (7.3s)
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.ODE.Gronwall` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDistance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.Calculus.Deriv.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6637/6868] Ran LiebRobinson.Imports:irArts
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.ODE.Gronwall` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDistance` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LiebRobinson/Imports.lean: imports `Mathlib.Analysis.Calculus.Deriv.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6638/6868] Built Analytic.Polymer (7.7s)
+✔ [6640/6868] Built Thm1.Dominate (8.9s)
+⚠ [6642/6868] Built QTO.Order (7.5s)
+warning: Proofs/QTO/Order.lean: imports `Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Order.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Order.lean: imports `Mathlib.LinearAlgebra.Complex.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6643/6868] Ran QTO.Order:irArts
+warning: Proofs/QTO/Order.lean: imports `Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Order.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Order.lean: imports `Mathlib.LinearAlgebra.Complex.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6644/6868] Built Thm1.Entire (9.3s)
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.Analytic.ChangeOrigin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6645/6868] Ran Thm1.Entire:irArts
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm1/Entire.lean: imports `Mathlib.Analysis.Analytic.ChangeOrigin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6646/6868] Built LiebRobinson.Dynamics (6.5s)
+✔ [6648/6868] Built Thm1.Egf (5.5s)
+⚠ [6650/6868] Built Analytic.Main (7.5s)
+warning: Proofs/Analytic/Main.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6651/6868] Ran Analytic.Main:irArts
+warning: Proofs/Analytic/Main.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6652/6868] Built QTO.Sqrt (6.8s)
+warning: Proofs/QTO/Sqrt.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Sqrt.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Sqrt.lean:74:18: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/QTO/Sqrt.lean:119:56: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/QTO/Sqrt.lean:167:21: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6653/6868] Ran QTO.Sqrt:irArts
+warning: Proofs/QTO/Sqrt.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Sqrt.lean: imports `Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6654/6868] Built PowerLaw.Analysis (8.3s)
+⚠ [6656/6868] Built Thm1.Operator (6.3s)
+warning: Proofs/Thm1/Operator.lean:65:18: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:149:48: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Proofs/Thm1/Operator.lean:153:34: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:162:48: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Proofs/Thm1/Operator.lean:167:21: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:171:46: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Proofs/Thm1/Operator.lean:173:12: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:180:19: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:180:54: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Proofs/Thm1/Operator.lean:181:43: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/Operator.lean:175:0: automatically included section variable(s) unused in theorem `Thm1.smul_pow_apply`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6658/6868] Built LiebRobinson.Bound (7.1s)
+ℹ [6660/6868] Built Analytic.Check (5.7s)
+info: Proofs/Analytic/Check.lean:9:0: 'Analytic.Main.analyticity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:10:0: 'Analytic.Fekete.free_energy_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:11:0: 'Analytic.Fekete.limit_along_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:12:0: 'Analytic.StarComp.prod_add_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:13:0: 'Analytic.StarComp.dyson_term_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:14:0: 'Analytic.StarComp.expand_320' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:15:0: 'Analytic.Holder.holder_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:16:0: 'Analytic.Holder.holder_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:17:0: 'Analytic.Holder.holder_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:18:0: 'Analytic.KP.Xi_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:19:0: 'Analytic.KP.norm_Xi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:20:0: 'Analytic.KP.exists_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:21:0: 'Analytic.Tree.Phi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:22:0: 'Analytic.Polymer.KP_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:23:0: 'Analytic.Polymer.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:24:0: 'Analytic.OneSpacer.three_lines_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:25:0: 'Analytic.OneSpacer.imag_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:26:0: 'Analytic.OneSpacer.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:27:0: 'Analytic.OneSpacer.master_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:28:0: 'Analytic.OneSpacer.oneSpacer_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:29:0: 'Analytic.Params.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Analytic/Check.lean:30:0: 'Analytic.Params.sum_exp_sub_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6662/6868] Built Paper.Statements.Theorem8 (5.7s)
+✔ [6664/6868] Built QTO.PMap (6.4s)
+⚠ [6666/6868] Built Thm1.Main (5.5s)
+warning: Proofs/Thm1/Main.lean:43:0: automatically included section variable(s) unused in theorem `Thm1.term_enorm_le`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6668/6868] Built LiebRobinson.Main (5.7s)
+✔ [6670/6868] Built Analytic (5.8s)
+✔ [6672/6868] Built Paper.Proofs.Theorem8 (5.8s)
+✔ [6674/6868] Built QTO.Chain (6.0s)
+⚠ [6676/6868] Built Thm1.LongRange (4.7s)
+warning: Proofs/Thm1/LongRange.lean:90:35: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Proofs/Thm1/LongRange.lean:113:30: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/LongRange.lean:113:61: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/LongRange.lean:246:19: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/Thm1/LongRange.lean:252:0: automatically included section variable(s) unused in theorem `Thm1.thm1_B_local`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Proofs/Thm1/LongRange.lean:264:0: automatically included section variable(s) unused in theorem `Thm1.thm1_longrange`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [6678/6868] Built LiebRobinson.OneD (4.4s)
+✔ [6680/6868] Built QTO.Cone (5.5s)
+ℹ [6682/6868] Built LiebRobinson.Check (5.5s)
+info: Proofs/LiebRobinson/Check.lean:5:0: 'LiebRobinson.lieb_robinson' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LiebRobinson/Check.lean:6:0: 'LiebRobinson.lieb_robinson_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LiebRobinson/Check.lean:7:0: 'LiebRobinson.lieb_robinson_1D' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6684/6868] Built PowerLaw.Duhamel (6.1s)
+⚠ [6686/6868] Built Thm2.Upper (6.8s)
+warning: Proofs/Thm2/Upper.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/Upper.lean:85:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Proofs/Thm2/Upper.lean:85:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Proofs/Thm2/Upper.lean:180:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm2/Upper.lean:221:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Proofs/Thm2/Upper.lean:223:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Proofs/Thm2/Upper.lean:228:25: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Proofs/Thm2/Upper.lean:227:10: Unused tactic linter: `all_goals
+  first
+  | exact_mod_cast hc
+  | omega
+  | exact Nat.choose_le_choose _ (by omega)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Proofs/Thm2/Upper.lean:233:36: Unused tactic linter: `exact Nat.choose_le_choose _ (by omega)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Proofs/Thm2/Upper.lean:227:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Proofs/Thm2/Upper.lean:233:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6687/6868] Ran Thm2.Upper:irArts
+warning: Proofs/Thm2/Upper.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6688/6868] Built Thm1.Paper (8.3s)
+warning: Proofs/Thm1/Paper.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6689/6868] Ran Thm1.Paper:irArts
+warning: Proofs/Thm1/Paper.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6690/6868] Built LiebRobinson (5.2s)
+✔ [6692/6868] Built PowerLaw.Main (6.2s)
+⚠ [6694/6868] Built Thm2.Lower (6.4s)
+warning: Proofs/Thm2/Lower.lean:83:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm2/Lower.lean:95:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm2/Lower.lean:238:48: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Lp_succ, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [6696/6868] Built Thm1 (6.4s)
+ℹ [6698/6868] Built Thm1.Check (6.5s)
+info: Proofs/Thm1/Check.lean:8:0: 'Thm1.timeEvDeco_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:9:0: 'Thm1.timeEvDeco_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:10:0: 'Thm1.timeEvDeco_Delta'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:11:0: 'Thm1.timeEvDeco_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:12:0: 'Thm1.thm1_B_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:13:0: 'Thm1.B_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:15:0: 'Thm1.T_union_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:16:0: 'Thm1.Tegf_le_Bq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm1/Check.lean:17:0: 'Thm1.thm1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6700/6868] Built KBody.Main (7.5s)
+warning: Proofs/KBody/Main.lean:43:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:47:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:64:43: Variable name `hTS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hTS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/KBody/Main.lean:65:44: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/KBody/Main.lean:208:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:254:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:254:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:259:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:259:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Main.lean:384:15: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+warning: Proofs/KBody/Main.lean:423:18: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+✔ [6702/6868] Built LRNotes.Depol (6.2s)
+✔ [6704/6868] Built PowerLaw.Induction (6.7s)
+⚠ [6706/6868] Built KBody.Limit (6.0s)
+warning: Proofs/KBody/Limit.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/KBody/Limit.lean: imports `Mathlib.Analysis.Analytic.ChangeOrigin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/KBody/Limit.lean:50:0: automatically included section variable(s) unused in theorem `KBody.series_bound`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Proofs/KBody/Limit.lean:94:0: automatically included section variable(s) unused in theorem `KBody.term_ofReal`:
+  [NormedAlgebra ℂ A]
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℂ A] [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Proofs/KBody/Limit.lean:143:40: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Proofs/KBody/Limit.lean:162:20: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+warning: Proofs/KBody/Limit.lean:163:75: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/KBody/Limit.lean:164:67: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Limit.lean:169:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Limit.lean:173:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Limit.lean:175:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/KBody/Limit.lean:176:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/KBody/Limit.lean:214:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/KBody/Limit.lean:254:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [6707/6868] Ran KBody.Limit:irArts
+warning: Proofs/KBody/Limit.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/KBody/Limit.lean: imports `Mathlib.Analysis.Analytic.ChangeOrigin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6708/6868] Built Thm2.QuasiExp (9.0s)
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.MeasureTheory.Integral.Gamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6709/6868] Ran Thm2.QuasiExp:irArts
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.MeasureTheory.Integral.Gamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm2/QuasiExp.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6710/6868] Built QTO.Invariance (22s)
+warning: Proofs/QTO/Invariance.lean:40:59: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/QTO/Invariance.lean:200:52: Variable name `hc₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6712/6868] Built LRNotes.Haar (14s)
+warning: Proofs/LRNotes/Haar.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6713/6868] Ran LRNotes.Haar:irArts
+warning: Proofs/LRNotes/Haar.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6714/6868] Built LRNotes.Filter (15s)
+warning: Proofs/LRNotes/Filter.lean: imports `Mathlib.MeasureTheory.Integral.ExpDecay` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LRNotes/Filter.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6715/6868] Ran LRNotes.Filter:irArts
+warning: Proofs/LRNotes/Filter.lean: imports `Mathlib.MeasureTheory.Integral.ExpDecay` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/LRNotes/Filter.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6716/6868] Built KBody (13s)
+ℹ [6718/6868] Built KBody.Check (13s)
+info: Proofs/KBody/Check.lean:3:0: 'KBody.kbody_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:4:0: 'KBody.Tk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:5:0: 'KBody.Tk_le_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:6:0: 'KBody.pot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:7:0: 'KBody.hC_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:8:0: 'KBody.adK_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:10:0: 'KBody.kbody_thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:11:0: 'KBody.coeff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/KBody/Check.lean:12:0: 'KBody.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6720/6868] Built PowerLaw.Final (17s)
+✔ [6722/6868] Built QTO.Local (12s)
+⚠ [6724/6868] Built Thm3.Main (15s)
+warning: Proofs/Thm3/Main.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/Thm3/Main.lean:72:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:124:54: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Proofs/Thm3/Main.lean:173:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:191:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:191:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:192:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:220:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:220:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:229:15: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Proofs/Thm3/Main.lean:277:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:304:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:304:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:313:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:324:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:324:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:325:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:325:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:412:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:416:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:416:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/Thm3/Main.lean:427:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:438:8: This simp argument is unused:
+  Matrix.mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, EuclideanSpace.single, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:438:23: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, EuclideanSpace.single, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:438:58: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, dotProduct, EuclideanSpace.single]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:481:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/Thm3/Main.lean:589:8: This simp argument is unused:
+  Matrix.mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, EuclideanSpace.single, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:589:23: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, EuclideanSpace.single, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:589:58: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, dotProduct, EuclideanSpace.single]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:667:37: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/Thm3/Main.lean:686:59: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Algebra.algebraMap_eq_smul_one, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6725/6868] Ran Thm3.Main:irArts
+warning: Proofs/Thm3/Main.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6726/6868] Built Thm2.Main (15s)
+warning: Proofs/Thm2/Main.lean:27:8: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+
+Hint: Replace the deprecated name:
+  ofReal_norm_̵e̵q̵_̵e̵n̵o̵r̵m̵
+warning: Proofs/Thm2/Main.lean:25:0: automatically included section variable(s) unused in theorem `Thm2.real_of_enorm`:
+  [NormedAlgebra ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Proofs/Thm2/Main.lean:189:0: automatically included section variable(s) unused in theorem `Thm2.thm6_longrange_abstract`:
+  [CompleteSpace A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Proofs/Thm2/Main.lean:266:8: Unused tactic linter: `(simp only [x]; push_cast; ring)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Proofs/Thm2/Main.lean:266:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Proofs/Thm2/Main.lean:266:35: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ℹ [6728/6868] Built PowerLaw.Check (27s)
+info: Proofs/PowerLaw/Check.lean:5:0: 'PowerLaw.lieb_robinson_powerLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/PowerLaw/Check.lean:6:0: 'PowerLaw.bootstrap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6730/6868] Built Thm2 (25s)
+✔ [6732/6868] Built Thm3 (25s)
+ℹ [6734/6868] Built Thm3.Check (25s)
+info: Proofs/Thm3/Check.lean:2:0: 'Thm3.nonAnalyticityH_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm3/Check.lean:3:0: 'Thm3.nonAnalyticityH_bound_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm3/Check.lean:4:0: 'Thm3.nonAnalyticityH' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6736/6868] Built Paper.Statements.Theorem3 (25s)
+✔ [6738/6868] Built Paper.Statements.Theorem1 (26s)
+⚠ [6740/6868] Built QTO.Tilt (27s)
+warning: Proofs/QTO/Tilt.lean:81:63: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Proofs/QTO/Tilt.lean:98:13: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [6742/6868] Built TwoBody.TDN (28s)
+✔ [6744/6868] Built PowerLaw (17s)
+⚠ [6746/6868] Built Thm2.Check (17s)
+info: Proofs/Thm2/Check.lean:3:0: 'Thm2.nonAnalyticityT_item1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:4:0: 'Thm2.nonAnalyticityT_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:5:0: 'Thm2.nonAnalyticityT_Delta_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:6:0: 'Thm2.nonAnalyticityT_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:8:0: 'Thm2.nonAnalyticityT_eq65' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:9:0: 'Thm2.nonAnalyticityT_item2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:10:0: 'Thm2.nonAnalyticityT_item2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:12:0: 'Thm2.tsum_le_Cxe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:13:0: 'Thm2.tsum_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:14:0: 'Thm2.D_lower_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/Thm2/Check.lean:15:0: 'Thm2.wq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Proofs/Thm2/Check.lean:23:6: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6748/6868] Built Paper.Proofs.Theorem1 (17s)
+✔ [6750/6868] Built Paper.Proofs.Theorem3 (17s)
+✔ [6752/6868] Built Paper.Statements.Theorem2 (17s)
+✔ [6754/6868] Built TwoBody.Setting (17s)
+✔ [6756/6868] Built QTO.Contraction (19s)
+✔ [6758/6868] Built Paper.Proofs.Theorem2 (6.7s)
+✔ [6760/6868] Built TwoBody.Counting (6.7s)
+✔ [6762/6868] Built LRNotes.Conv (7.7s)
+⚠ [6764/6868] Built QTO.Telescope (5.6s)
+info: Proofs/QTO/Telescope.lean:48:15: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Proofs/QTO/Telescope.lean:59:24: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Proofs/QTO/Telescope.lean:68:76: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Proofs/QTO/Telescope.lean:105:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Proofs/QTO/Telescope.lean:112:33: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Proofs/QTO/Telescope.lean:147:23: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [6766/6868] Built LRNotes.GFun (3.9s)
+⚠ [6768/6868] Built TwoBody.Pieces (5.4s)
+warning: Proofs/TwoBody/Pieces.lean:107:23: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/TwoBody/Pieces.lean:252:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/Pieces.lean:260:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6770/6868] Built LRNotes.Common (4.3s)
+✔ [6772/6868] Built QTO.Tails (8.2s)
+✔ [6774/6868] Built TwoBody.Decomp (4.1s)
+✔ [6776/6868] Built LRNotes.RowExp (5.7s)
+⚠ [6778/6868] Built TwoBody.IP (4.8s)
+warning: Proofs/TwoBody/IP.lean:37:53: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6780/6868] Built QTO.Recursion (5.6s)
+warning: Proofs/QTO/Recursion.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Recursion.lean:28:61: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/QTO/Recursion.lean:28:74: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Proofs/QTO/Recursion.lean:93:13: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [6781/6868] Ran QTO.Recursion:irArts
+warning: Proofs/QTO/Recursion.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6782/6868] Built TwoBody.Kernel (4.4s)
+warning: Proofs/TwoBody/Kernel.lean:64:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/TwoBody/Kernel.lean:64:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6784/6868] Built QTO.FixedPoint (5.3s)
+✔ [6786/6868] Built QTO.Limit (4.8s)
+⚠ [6788/6868] Built TwoBody.REP (8.3s)
+warning: Proofs/TwoBody/REP.lean:174:13: Variable name `hJ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hJ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6790/6868] Built QTO.Loc3 (4.9s)
+⚠ [6792/6868] Built TwoBody.REP2 (4.5s)
+warning: Proofs/TwoBody/REP2.lean:62:19: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Proofs/TwoBody/REP2.lean:103:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/REP2.lean:136:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/REP2.lean:136:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/REP2.lean:137:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/TwoBody/REP2.lean:137:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/TwoBody/REP2.lean:151:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6794/6868] Built QTO.State (5.2s)
+⚠ [6796/6868] Built TwoBody.REP3 (5.5s)
+warning: Proofs/TwoBody/REP3.lean:28:27: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6798/6868] Built QTO.FiniteVolume (5.2s)
+⚠ [6800/6868] Built TwoBody.Chain (5.2s)
+warning: Proofs/TwoBody/Chain.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/TwoBody/Chain.lean:226:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/Chain.lean:259:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/Chain.lean:291:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/Chain.lean:291:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/TwoBody/Chain.lean:292:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6801/6868] Ran TwoBody.Chain:irArts
+warning: Proofs/TwoBody/Chain.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6802/6868] Built TwoBody.Final (4.3s)
+warning: Proofs/TwoBody/Final.lean: imports `Mathlib.Topology.Algebra.Order.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6803/6868] Ran TwoBody.Final:irArts
+warning: Proofs/TwoBody/Final.lean: imports `Mathlib.Topology.Algebra.Order.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6804/6868] Built QTO.ThermoLimit (6.1s)
+✔ [6806/6868] Built TwoBody.B40 (4.3s)
+✔ [6808/6868] Built QTO.Infinite (5.1s)
+ℹ [6810/6868] Built TwoBody.Check (4.3s)
+info: Proofs/TwoBody/Check.lean:5:0: @TwoBody.Model.lieb_robinson_B40 : ∀ {𝔄 : Type u_1} [inst : CStarAlgebra 𝔄] (M : TwoBody.Model 𝔄) (α J J₀ : ℝ),
+  2 < α →
+    0 ≤ J →
+      0 < J₀ →
+        M.PairBound α J →
+          (∀ (z : ℤ), ∑ i with z ∈ M.S i, ‖M.Φ i‖ ≤ J₀) →
+            ∀ (x y : ℤ),
+              x ≠ y →
+                ∀ (A B : 𝔄),
+                  A ∈ M.loc ↑{x} →
+                    B ∈ M.loc ↑{y} →
+                      ∀ (t : ℝ),
+                        ‖LiebRobinson.comm A (LiebRobinson.τ (∑ i, M.Φ i) t B)‖ ≤
+                          TwoBody.CB40 α J J₀ * ‖A‖ * ‖B‖ * min 2 ((1 + |t|) ^ (α ^ 2 / (α - 2)) / |↑x - ↑y| ^ α)
+info: Proofs/TwoBody/Check.lean:6:0: 'TwoBody.Model.lieb_robinson_B40' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6812/6868] Built TwoBody (4.6s)
+✔ [6814/6868] Built QTO.Admissible (10s)
+✔ [6816/6868] Built LRNotes.RowPow (5.2s)
+⚠ [6818/6868] Built QTO.TOE (4.4s)
+warning: Proofs/QTO/TOE.lean: imports `Mathlib.Analysis.ODE.Gronwall` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6819/6868] Ran QTO.TOE:irArts
+warning: Proofs/QTO/TOE.lean: imports `Mathlib.Analysis.ODE.Gronwall` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6820/6868] Built LRNotes.Check (3.9s)
+info: Proofs/LRNotes/Check.lean:7:0: 'LRNotes.Depol.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:8:0: 'LRNotes.haarDepol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:9:0: 'LRNotes.fβ_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:10:0: 'LRNotes.moment_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:11:0: 'LRNotes.gam_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:12:0: 'LRNotes.gam_pl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:13:0: 'LRNotes.row1_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:14:0: 'LRNotes.row1_Gbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:15:0: 'LRNotes.row1_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:16:0: 'LRNotes.row2_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:17:0: 'LRNotes.row2_Gbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:18:0: 'LRNotes.row2_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:19:0: 'LRNotes.row3_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:20:0: 'LRNotes.row3_Gbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/LRNotes/Check.lean:21:0: 'LRNotes.row3_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6822/6868] Built QTO.Fbeta (5.7s)
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6823/6868] Ran QTO.Fbeta:irArts
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/QTO/Fbeta.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6824/6868] Built LRNotes (4.1s)
+✔ [6826/6868] Built QTO.QBPLayer (5.2s)
+✔ [6828/6868] Built QTO.Main (4.9s)
+⚠ [6830/6868] Built Paper.Statements.Theorem4 (14s)
+warning: Paper/Statements/Theorem4.lean:19:53: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Paper/Statements/Theorem4.lean:28:68: Variable name `H'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Paper/Statements/Theorem4.lean:34:40: Variable name `hTH'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hTH'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [6832/6868] Built Paper.Statements.Theorem5 (14s)
+✔ [6834/6868] Built Paper.Statements.Theorem6 (14s)
+✔ [6836/6868] Built QTO.Model (14s)
+✔ [6838/6868] Built Paper.Proofs.Theorem4 (17s)
+✔ [6840/6868] Built Paper.Proofs.Theorem5 (17s)
+✔ [6842/6868] Built Paper.Proofs.Theorem6 (17s)
+✔ [6844/6868] Built QTO.DecayCorr (20s)
+⚠ [6846/6868] Built QTO.DecayRates (11s)
+warning: Proofs/QTO/DecayRates.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6847/6868] Ran QTO.DecayRates:irArts
+warning: Proofs/QTO/DecayRates.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6848/6868] Built QTO.FiniteCorr (14s)
+warning: Proofs/QTO/FiniteCorr.lean:207:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Proofs/QTO/FiniteCorr.lean:432:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [6850/6868] Built Paper.Statements.Theorem7 (4.5s)
+✔ [6852/6868] Built QTO.DecayRates2 (10s)
+✔ [6854/6868] Built Paper.Proofs.Theorem7 (4.5s)
+✔ [6856/6868] Built QTO.DecayRates3 (9.9s)
+ℹ [6858/6868] Built QTO.Check (29s)
+info: Proofs/QTO/Check.lean:6:0: 'QTO.thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:7:0: 'QTO.thermodynamic_limit_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:8:0: 'QTO.QBPType.loc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:9:0: 'QTO.QBPType.hvec_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:10:0: 'QTO.QBPType.eigenstate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:11:0: 'QTO.QBPType.Lit_one_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:12:0: 'QTO.Hastings.finiteVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:13:0: 'QTO.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:14:0: 'QTO.eventually_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:15:0: 'QTO.Flow.dress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:16:0: 'QTO.Flow.norm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:17:0: 'QTO.fβ_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:18:0: 'QTO.Dyn.norm_gen_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:19:0: 'QTO.Dyn.norm_gen_sub_E_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:20:0: 'QTO.QBPType.ofFlows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:21:0: 'QTO.Lmap_close_of_flows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:22:0: 'QTO.Dn_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:23:0: 'QTO.Model.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:24:0: 'QTO.decayCorr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:25:0: 'QTO.QBPType.rhoH_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:26:0: 'QTO.QBPType.forget_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:27:0: 'QTO.QBPType.Δ_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:28:0: 'QTO.QBPType.Δ_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:29:0: 'QTO.rate_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:30:0: 'QTO.QBPType.forget_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:31:0: 'QTO.QBPType.forget_alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:32:0: 'QTO.QBPType.decay_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:33:0: 'QTO.QBPType.decay_alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:34:0: 'QTO.QBPType.decay_twoBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:35:0: 'QTO.QBPType.decay_algLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:36:0: 'QTO.Ssum_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:37:0: 'QTO.Ssum_le_logpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:38:0: 'QTO.QBPType.decay_logalg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:39:0: 'QTO.QBPType.decay_algLog_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:40:0: 'QTO.Hastings.corr_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:41:0: 'QTO.Hastings.corr_fin_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:42:0: 'QTO.Hastings.Δfin_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/QTO/Check.lean:43:0: 'QTO.Hastings.Δfin_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6860/6868] Built Paper.CorrelationRates (31s)
+✔ [6862/6868] Built MainResults (13s)
+✔ [6864/6868] Built Paper.AxiomAudit (16s)
+✔ [6866/6868] Built Publication (14s)
+Build completed successfully (6868 jobs).

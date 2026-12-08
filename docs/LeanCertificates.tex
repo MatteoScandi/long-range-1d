@@ -1,0 +1,134 @@
+\section{Computer-Assisted Formalization and \texorpdfstring{Lean~4}{Lean 4} Certificates}\label{app:leanCertificates}
+
+The Lean formalization presented here corroborates the results presented in the paper, but it still requires careful independent checking, particularly of the formal statements, their hypotheses, and their correspondence with the physical models. The certificates provide machine-checked proofs of estimates and abstract implications associated with the main results. Several physical-model constructions and analytical prerequisites remain explicit inputs. Consequently, the current repository does not yet constitute an unconditional, end-to-end formalization of all the physical claims.
+
+The repository uses \textsc{Lean~4} (\texttt{v4.36.0-rc1}) and a pinned revision of \textsc{Mathlib}. Its public interfaces are organized around Theorems~\ref{thm:timeEvDeco}--\ref{thm:analyticity}, the overview results in the Introduction, and their supporting arguments. A local source rebuild on 7~December~2026 succeeded with no errors and no \texttt{sorry} warnings. The $17$ designated certificates in \texttt{Paper/AxiomAudit.lean} passed guarded \texttt{\#print axioms} checks, and a supplementary audit of $51$ declarations in the imported \texttt{Publication} namespace also passed. Their transitive axiom dependencies were confined to \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. These checks exclude unfinished proofs and additional global axioms from the audited dependencies; they do not discharge hypotheses appearing as theorem arguments or as fields of supplied structures. The environment, source identity, warnings, and scope of the recorded checks are documented in \texttt{checks/VERIFICATION.md}.
+
+\subsection{Organization and Architecture of the Lean Repository}\label{subsec:leanArch}
+
+The Lake project, \texttt{longRange1D}, has $124$ modules in the publication build, organized in three layers:
+\begin{enumerate}
+    \item \textbf{Public entry points:}
+    \texttt{MainResults.lean} provides documented declarations and aliases associated with the manuscript's theorem numbering. The exact hypotheses are given by the Lean signatures and the definitions they use. \texttt{Publication.lean} is the default build target and imports the publication modules together with the designated certificate audit.
+    \item \textbf{Statements, proof bridges, and audits:}
+    \texttt{Paper/Statements/Theorem1.lean}--\texttt{Theorem8.lean} define the proposition bundles, and \texttt{Paper/Proofs/} assembles their proofs from the supporting libraries. \texttt{Paper/CorrelationRates.lean} contains the quantitative decay-rate certificates. \texttt{Paper/AxiomAudit.lean} checks $17$ named certificates and their transitive axiom dependencies; this selected list is distinct from an audit of every declaration in every imported library.
+    \item \textbf{Supporting proof libraries:}
+    The $104$ modules in \texttt{Proofs/} are arranged in ten library namespaces:
+    \begin{itemize}
+        \item \texttt{Thm1} and \texttt{KBody} contain the majorant, complex-time evolution, truncation, locality, and thermodynamic-limit estimates under their stated quasi-local algebra and interaction hypotheses.
+        \item \texttt{Thm2} and \texttt{Thm3} contain the quasi-exponential estimates, dyadic-tree lower bounds, and matrix-model divergence certificates, together with a finite-volume diagonal local-algebra example.
+        \item \texttt{LiebRobinson}, \texttt{PowerLaw}, \texttt{TwoBody}, and \texttt{LRNotes} contain finite-volume commutator bounds and averaging/filter estimates under the specified model and measure assumptions.
+        \item \texttt{QTO} contains transfer-operator estimates, cone invariance, Perron--Frobenius and contraction arguments, limit results, and correlation estimates conditional on the supplied chain, QBP, and Gibbs-compatibility data.
+        \item \texttt{Analytic} contains the ordered expansions, H\"older and polymer estimates, parameter-selection lemmas, Fekete convergence, and the final holomorphy implication. The block representation, several connecting estimates, and the Vitali--Porter input remain explicit hypotheses where indicated below.
+    \end{itemize}
+\end{enumerate}
+
+% Preserve the manuscript's table convention: plain l columns with parbox cells.
+\newcommand{\leancell}[2]{\parbox[t]{#1}{\raggedright #2\strut}}
+\newcommand{\leanrow}[3]{\leancell{0.33\textwidth}{#1} & \leancell{0.29\textwidth}{#2} & \leancell{0.29\textwidth}{#3} \\}
+\begin{table*}[t]
+\centering
+\caption{Manuscript-to-certificate correspondence. Each entry refers to the formal statement with its explicit hypotheses; the table does not assert that every physical-model instantiation has been completed.}
+\label{tab:lean_map}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lll}
+\hline\hline
+\leanrow{\textbf{Manuscript result (location)}}{\textbf{Core Lean modules}}{\textbf{Public certificate (\texttt{Publication})}}
+\hline
+\leanrow{Theorem~\ref{thm:timeEvDeco} (Result~\ref{thm:analyticComplexEvEXP}), \S\ref{subsec:exp}}{\texttt{Thm1.Paper}, \texttt{Thm1.Entire}, \texttt{Thm3.Main}}{\texttt{theorem1}, \texttt{theorem1\_concrete\_\allowbreak spin\_chain}}
+\leanrow{$k$-body interactions \& $\tau_z^\infty$, App.~\ref{app:kBodiesExp}}{\texttt{KBody.Main}, \texttt{KBody.Limit}}{\texttt{theorem1\_thermodynamic\_\allowbreak limit}}
+\leanrow{Theorem~\ref{thm:nonAnalyticityT}, \S\ref{subsec:poly}}{\texttt{Thm2.Main}, \texttt{Thm2.Lower}}{\texttt{theorem2}}
+\leanrow{Theorem~\ref{thm:nonAnalyticityH} (Result~\ref{thm:nonanalyticComplexEvPOLY}), \S\ref{subsec:poly}}{\texttt{Thm3.Main}}{\texttt{theorem3}}
+\leanrow{Lemmas~\ref{lemma:QBPprop}--\ref{lemma:transferOp} (QBP layer), \S\ref{subsec:QBP}}{\texttt{QTO.TOE}, \texttt{QTO.QBPLayer}}{\texttt{QTO.QBPType.ofFlows}, \texttt{Lmap\_close\_of\_flows}}
+\leanrow{Theorem~\ref{thm:thermodynamic-limit}, \S\ref{subsec:KMS}}{\texttt{QTO.Main}, \texttt{QTO.Infinite}, \texttt{QTO.Admissible}}{\texttt{theorem4}}
+\leanrow{Lemma~\ref{lemma:RuelleCone} \& Theorem~\ref{thm:fixedPoint}, \S\ref{subsec:technicalLemmas}}{\texttt{QTO.Invariance}, \texttt{QTO.FixedPoint}}{\texttt{theorem5}}
+\leanrow{Lemmas~\ref{lemma:localization}, \ref{lemma:finiteVolume}, \ref{lemma:abstract} \& Theorem~\ref{thm:loc3}, \S\ref{subsec:technicalLemmas} and App.~\ref{app:tiltedOp}}{\texttt{QTO.Tilt}, \texttt{QTO.Contraction}, \texttt{QTO.Loc3}, \texttt{QTO.FiniteVolume}}{\texttt{theorem6}}
+\leanrow{Theorem~\ref{thm:decayCorr} (Result~\ref{thm:clusteringCorrelations}) \& Lemma~\ref{lemma:decCorr}, \S\ref{subsec:DecayOfCorrelations}}{\texttt{QTO.DecayCorr}, \texttt{QTO.FiniteCorr}, \texttt{QTO.DecayRates3}}{\texttt{theorem7}, \texttt{theorem7\_rate\_*}, \texttt{theorem7\_rate\_*\_\allowbreak unconditional}}
+\leanrow{Theorem~\ref{thm:analyticity} (Result~\ref{thm:analyticFreeEnergy}) \& Lemmas~\ref{lemma:partFDecomp}--\ref{lemma:oneSpacer}, \S\ref{sec:analytic}}{\texttt{Analytic.Main}, \texttt{Analytic.KP}, \texttt{Analytic.OneSpacer}, \texttt{Analytic.Fekete}}{\texttt{theorem8}, \texttt{theorem8\_parameter\_\allowbreak choice}}
+\leanrow{Lieb--Robinson \& QBP filter bounds, App.~\ref{app:LRbounds}}{\texttt{LiebRobinson}, \texttt{PowerLaw}, \texttt{TwoBody}, \texttt{LRNotes}}{\texttt{lieb\_robinson\_1D}, \texttt{lieb\_robinson\_powerLaw}, \texttt{lieb\_robinson\_B40}, \texttt{LRNotes.row*}}
+\hline\hline
+\end{tabular}
+\end{table*}
+
+\subsection[Scope of the Formal Certificates]{Scope of the Formal Certificates and Remaining Hypotheses}\label{subsec:leanAssumptions}
+
+The distinction between logical axioms and mathematical hypotheses is essential. Passing a typed \texttt{structure} or a proposition to a theorem makes the corresponding assumptions explicit; it does not prove that the structure can be constructed for a given Hamiltonian. The certificates below establish their conclusions for data satisfying their stated hypotheses.
+
+\paragraph{Components proved within the stated settings.}
+\begin{enumerate}
+    \item \emph{Majorant analyticity, evolution estimates, and matrix examples.}
+    In \texttt{Thm1.Entire}, the majorant $\mcB_\xi$ is proved analytic at every complex argument. The \texttt{Thm1} and \texttt{KBody} libraries establish the associated evolution, truncation, and locality estimates and the thermodynamic-limit result under the hypotheses of their quasi-local algebra and interaction settings.
+
+    The finite-volume construction \texttt{Thm3.spinChainQuasiLocal} uses the complex qubit matrix algebra with its operator norm, but its local subalgebras, defined through \texttt{IsSpinDiagLocal}, contain only diagonal matrices with the specified configuration dependence. It verifies a local-algebra example and membership of occupation projections; it does not construct the full local quantum-spin net or the infinite half-chain interface. Separately, the dyadic matrix-model certificates in \texttt{Thm3.Main} prove the divergence statements in their real, complex, and rescaled forms. The unit-norm rescaling $V_{x,y}/\sqrt{2}$ has the corresponding rescaled time threshold.
+
+    \item \emph{Lieb--Robinson and filter estimates.}
+    The libraries contain formal proofs of the exponential, general power-law, and improved two-body power-law bounds associated with Appendix~\ref{app:LRbounds}, under their stated finite-volume model assumptions; compare Refs.~\cite{nachtergaele2009locality,else2020improved,foss2015nearly}. The filter estimates use probability averages over the specified local unitaries and thermal-filter integration. Although the averaging construction is named \texttt{LRNotes.haarDepol}, identifying the supplied measure with Haar measure and the resulting maps with the normalized partial traces requires additional justification.
+
+    \item \emph{Transfer-operator limits and auxiliary parameter conditions.}
+    Given the QTO interfaces, \texttt{QTO.FixedPoint} obtains the cone eigenoperator from norm-Cauchy iteration, using projective contraction instead of a Schauder--Tychonoff argument. The positive-map interface specifies positive, star-preserving complex-linear maps; complete positivity is not part of that interface. Unitality is used where it is supplied or proved.
+
+    The admissibility results show that, for a nonnegative, antitone, summable profile $\Xi$ and $K\geq1$, the stated \texttt{Standing} and \texttt{Thresh} conditions hold for sufficiently large $\ell$ and $N\geq2\ell+1$, for the supplied transfer data. The rate certificates additionally discharge specified rate-smallness conditions under their profile hypotheses. The exponential certificate derives summability from its exact exponential profile. The algebraic and two-body certificates still explicitly assume summability as well as their respective decay bounds.
+
+    The suffix \texttt{\_unconditional} in these declaration names therefore refers to the removal of those auxiliary threshold assumptions. All three rate certificates still quantify over a supplied \texttt{QTO.Chain} and \texttt{QTO.QBPType}; they do not construct these data from a physical Hamiltonian.
+
+    \item \emph{Polymer estimates, parameter selection, and Fekete convergence.}
+    The \texttt{Analytic} library proves ordered-expansion, H\"older, Koteck\'y--Preiss, and parameter-selection results under their stated hypotheses, including a Dobrushin-style proof of the polymer criterion; compare Ref.~\cite{friedli2017statistical}. Its single-spacer estimates take clustering, localization or decay estimates, and a master inequality as inputs. An explicit instantiation connecting those inputs to the QTO and Lieb--Robinson certificates for the physical model is still required.
+
+    The second conjunct of \texttt{Publication.theorem8} applies Fekete's lemma to derive real-slice convergence from approximate subadditivity and a linear lower bound for the supplied partition functions. Those inequalities remain hypotheses; the certificate does not itself derive them from the physical QBP construction.
+\end{enumerate}
+
+\paragraph{Principal remaining inputs and connections.}
+The following obligations must be distinguished from the proofs of the implications that use them:
+\begin{enumerate}
+    \item \emph{Physical observable algebras and states.}
+    \texttt{QTO.Chain} supplies local algebras, conditional expectations, shifts, and weighted slice data with their specified properties. Constructing the intended infinite spin-chain algebra and identifying these operations with their physical counterparts remains a model-construction task in this formalization. \texttt{QTO.Model.nonvacuous} provides a scalar example on $\CC$, establishing satisfiability in that example rather than an interacting noncommutative spin-chain realization.
+
+    Under the relevant interfaces, \texttt{Publication.theorem4} proves convergence of the supplied Gibbs functionals, uniqueness among normalized continuous transfer eigenfunctionals, and compatibility and limit statements. Its shift-invariant limiting functional is formally a functional on the supplied ambient algebra. Identifying that algebra and functional with the physical two-sided system requires the corresponding construction.
+
+    \item \emph{QBP flows and Gibbs compatibility.}
+    \texttt{QTO.Flow} supplies differentiable solutions of the specified linear operator ODEs. The estimates derived from these solutions do not by themselves establish their existence. \texttt{QTO.QBPType} includes dressing operators and localization/approximation estimates. \texttt{QTO.Gibbs} and \texttt{QTO.Hastings} supply finite-volume data, transfer/Gibbs compatibility, and the approximation control encoded by their fields. These inputs must be established for the Hamiltonians to which the physical conclusions are applied.
+
+    \item \emph{Probability averages and partial traces.}
+    The assumptions on the local-unitary measure and the depolarizing maps used by \texttt{LRNotes} must be connected to the Haar averages or normalized partial traces used in the paper. The abstract averaging estimates do not alone establish this identification or the matching of their rates to the physical QBP data.
+
+    \item \emph{Polymer representation and bounds.}
+    \texttt{Analytic.Main.\allowbreak BlockRepresentation} supplies holomorphic prefactors and activities, logarithm bounds, the partition-function factorization, activity product estimates, and per-block Koteck\'y--Preiss smallness. Constructing this structure for the physical partition functions includes substantive estimates and identifications; it is more than tensor-product bookkeeping. The separately proved expansion, H\"older, spacer, and parameter-selection lemmas must be explicitly connected to these fields.
+
+    \item \emph{Real-slice convergence inputs.}
+    Write $a_n(x)=\log\operatorname{Re} Z_n(x)$ for the partition functions supplied by the block representation. The first conjunct of \texttt{Publication.theorem8} assumes convergence of $a_n(x)/n$. The second proves that convergence from hypotheses of the form
+    \[
+        a_{m+n}(x)\leq a_m(x)+a_n(x)+K(x),
+        \qquad
+        -c(x)n\leq a_n(x).
+    \]
+    Positivity and reality of $Z_n(x)$ on the real slice are also supplied. Establishing these hypotheses for the physical partition functions remains a separate connection to the Hamiltonian model.
+
+    \item \emph{Vitali--Porter convergence and free-energy interpretation.}
+    Both conjuncts of \texttt{Publication.theorem8} take the theorem-shaped proposition \texttt{Analytic.Main.VitaliPorter} as an explicit hypothesis. It upgrades the stipulated boundedness and real-slice convergence to locally uniform holomorphic convergence. The applicability of this input to the chosen domain, real slice, and finite-dimensional complex parameter space must be justified.
+
+    The formal conclusion concerns limits of holomorphic logarithms divided by the index $n$. Identifying the supplied $Z_n$ with the physical partition functions, relating $n$ to physical volume, and applying the paper's free-energy normalization are part of the mathematical correspondence to be checked.
+\end{enumerate}
+
+\paragraph{KMS identification.}
+The identification with the unique $(\tau^{\Z},\beta)$-KMS state using Araki--Kishimoto uniqueness~\cite{araki1975uniqueness,kishimoto1976uniqueness} remains external. The repository does not currently formalize that uniqueness theorem. Uniqueness of a normalized transfer eigenfunctional, or convergence of the supplied Gibbs sequence, does not by itself establish uniqueness among all KMS states.
+
+\subsection{Technical Refinements Highlighted by Formalization}\label{subsec:leanRefinements}
+
+Within the stated formal settings, the certificates make the following choices explicit:
+\begin{itemize}
+    \item \textbf{Operator-order formulation of the Ruelle cone.}
+    The cone conditions are expressed using the $C^*$-algebraic order,
+    $A_k^{-1}\EE_{[1,k]}(Q)\leq Q\leq A_k\EE_{[1,k]}(Q)$.
+    The fixed-point estimates include the corresponding $D^{-2}$ order sandwich under their normalization and parameter hypotheses; compare Eqs.~\eqref{eq:hFixedPoint}--\eqref{eq:boundPowersL}.
+    \item \textbf{A positive algebraic envelope at zero separation.}
+    The general algebraic rate uses
+    $\log^{\alpha-1}(e+r)/(1+r)^{\alpha-2}$.
+    For the stated range of $\alpha$, this is positive at $r=0$ and has the same large-$r$ asymptotics as the expression with $\log(1+r)$.
+    \item \textbf{A holomorphic logarithm normalized on the real slice.}
+    The formal analyticity argument constructs logarithms $\ell_n$ satisfying $\exp(\ell_n)=Z_n$ and agreeing with the real logarithm on the supplied real slice. It does not assume that one fixed principal branch remains valid on a common complex neighborhood for every volume. The normalization uses constancy of the relevant integer-valued branch difference on the preconnected real slice.
+\end{itemize}
+
+The compiled proofs and axiom audits provide evidence for these formal implications. Careful review of the definitions, hypotheses, normalizations, and physical-model connections remains necessary before interpreting them as a complete certification of the paper's physical results.
+
